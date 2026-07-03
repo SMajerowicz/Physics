@@ -1,5 +1,43 @@
-\chapter{Rappels et conventions d'\'{e}criture}
+\chapter{Rappels et conventions d'\'{e}criture}\label{PAR:1}
 
-\section{Conventions d'Einstein}
+\section{Conventions d'Einstein}\label{PAR:1_1}
 
 Une suite \emph{contravariante} est l'ensemble de $n$ quantit\'{e}s \'{e}tiquet\'{e}es par la m\^{e}me lettre et qui diff\`{e}rent par un indice plac\'{e} en position sup\'{e}rieure : $\{a^{1},a^{2},\dots,a^{n}\}$. Une suite \emph{covariante} est construire de mani\`{e}re identique \`{a} l'exception du fait que l'indice est en position inf\'{e}rieure : $\{b_{1},b_{2},\dots,b_{n}\}$.
+
+Pour aller plus loin, nous notons~:
+\begin{itemize}
+	\item la suite \emph{deux fois contravariante} comme l'ensemble des $n^{2}$ quantit\'{e}s \'{e}tiquet\'{e}es par la m\^{e}me lettre et qui diff\`{e}rent par deux indices en position sup\'{e}rieure~: $\{a^{11},\dots,a^{1n},a^{21},\dots,a^{2n},\dots,a^{n1},\dots,a^{nn}\}$ ;
+	\item la suite \emph{deux fois covariante} construite de mani\`{e}re identique mais avec deux indices en position inf\'{e}rieure~: $\{a_{11},\dots,a_{1n},a_{21},\dots,a_{2n},\dots,a_{n1},\dots,a_{nn}\}$ ;
+	\item la suite \emph{mixte, une fois contravariante et une fois covariante} construite de mani\`{e}re identique mais avec le premier indice plac\'{e} en position sup\'{e}rieure et le second en position inf\'{e}rieure~: $a^{i}_{j}$.
+\end{itemize}
+En d\'{e}finissant la somme telle que~:
+\be
+	a_{1} + a_{2} + \ldots + a_{n} = \sum_{i=1}^{n}a_{i} \label{EQ:1_1}
+\ee
+et en s'appuyant sur la commutativit\'{e} de l'op\'{e}rateur de sommation << $+$ >> alors par exemple pour nous faire intervenir la somme double~:
+\bea
+	S^{i} & = & a^{i}_{1}b^{1}_{1}c^{1} + a^{i}_{1}b^{1}_{2}c^{2} + a^{i}_{2}b^{2}{2}c^{2} = \sum_{j=1}^{2}\left(\sum_{k=1}^{2}a^{i}_{j}b^{j}_{k}c^{k}\right) \nonumber \\
+	\Leftrightarrow S^{i} & = & \sum_{k=1}^{2}\left(\sum_{j=1}^{2}a^{i}_{j}b^{j}_{k}c^{k}\right) \label{EQ:1_2} \\
+	\Leftrightarrow S^{i} & = & \sum_{j,k=1}^{2}a^{i}_{j}b^{j}_{k}c^{k} \label{EQ:1_3}
+\eea
+Devant cette notation trop lourde en alg\`{e}bre tensorielle, Einstein a imagin\'{e} une notation simplifi\'{e}e telle que la somme double pr\'{e}c\'{e}dente s'\'{e}crive~:
+\be
+	S^{i} = a^{i}_{j}b^{j}_{k}c^{k} \label{EQ:1_4}
+\ee
+Il s'agit de la \emph{convention d'Einstein} pour laquelle toute expression de type mon\^{o}me indic\'{e} contenant un indice contravariant et un indice covariant identiques doit \^{e}tre comprise comme une somme sur cet indice et sur l'ensemble des valeurs qu'il doit prendre. Ainsi $a_{i}b^{i} = \sum_{i=1}^{n}a_{i}b_{i}$. $i$ et $j$ sont des \emph{indices muets} alors que dans l'expression (\ref{EQ:1_4}), l'indice $i$ est une \emph{indice libre}.
+
+\section{Symbole de Kronecker}\label{PAR:1_2}
+
+Le \emph{symbole de Kronecker} d\'{e}signe par la lettre $\delta$ la quantit\'{e} qui est nulle et \'{e}tiquet\'{e}e par deux indices si la valeur respective des deux indices est diff\'{e}rente et qui vaut 1 dans le cas de l'\'{e}galit\'{e}. Ainsi, le symbole de Kronecker s'\'{e}crit~:
+\benn
+	\begin{cases}
+		\forall(i,j)\in\mathbb{Z}^{2}\text{, }\delta_{ij} = \delta^{ij} = \delta^{i}_{j} = \delta^{j}_{i} \\
+		\forall i \ne j\text{, }\delta_{ij} = 0 \\
+		\forall i = j\text{, }\delta_{ij} = 1
+	\end{cases}
+\eenn
+Pour illustrer, nous avons $a_{jk} = \sum_{i}a_{ik}\delta^{k}_{j} = a_{ik}\delta^{k}_{j}$ en utilisant la convention d'Einstein introduite dans la paragraphe (\ref{PAR:1_1}).
+
+\section{Symbole de Levi-Civita}\label{PAR:1_3}
+
+\subsection{Permutations}\label{PAR:1_3_1}
