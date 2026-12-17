@@ -41,3 +41,13 @@ Pour illustrer, nous avons $a_{jk} = \sum_{i}a_{ik}\delta^{k}_{j} = a_{ik}\delta
 \section{Symbole de Levi-Civita}\label{PAR:1_3}
 
 \subsection{Permutations}\label{PAR:1_3_1}
+
+Soit $N = \{1,\ldots,n\}$ l'ensemble des $n$ premiers entiers. Nous appelons permutation $P$ sur $N$ toute bijection de $N$ sur lui-m\^{e}me. Ainsi $P$ fait correspondre \`{a} $N$ l'ensemble des nombres $\{p_{1},\ldots,p_{n}\}$ qui reproduit les nombres $\{1,\ldots,n\}$ dans un ordre diff\'{e}rent. Le nombre de permutations diff\'{e}rentes possibles vaut $n!$.
+
+Il est parfois utile d'introduire les \emph{permutations circulaires} qui d\'{e}cale la totalit\'{e} des nombres d'une valeur d'indice donn\'{e}e en conservant l'ordre, par exemple~:
+\benn
+	\{p_{1},\ldots,p_{k},p_{k+1},\ldots,p_{n}\} \rightarrow \{p_{k+1},\ldots,p_{n},p_{1},\ldots,p_{k}\}
+\eenn
+L'ensemble des permutations sur $N$ muni d'une loi de composition traditionnelle des applications poss\`{e}de la structure d'un groupe\footnote{Voir \emph{https://fr.wikipedia.org/wiki/Groupe\_de\_permutations}} et la permutation identit\'{e} $\{1,\ldots,n\}$ est l'\'{e}l\'{e}ment neutre du groupe.
+
+Pour une permutation $P$ d\'{e}finie par $\{p_{1},\ldots,p_{n}\}$, nous consid\'{e}rons toutes les paires $(p_{i},p_{j})$ possibles et nous comptons le nombre $r$ tel que si $i < j$ alors $p_{i} > p_{j}$. La \emph{signature} de $P$, not\'{e}e $\sigma_{p}$, vaut $(-1)^{r}$. Une permutation de signature $+1$, respectivement $-1$, est dite \emph{paire}, respectivement \emph{impaire}.
