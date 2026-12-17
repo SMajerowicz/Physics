@@ -51,3 +51,16 @@ Il est parfois utile d'introduire les \emph{permutations circulaires} qui d\'{e}
 L'ensemble des permutations sur $N$ muni d'une loi de composition traditionnelle des applications poss\`{e}de la structure d'un groupe\footnote{Voir \emph{https://fr.wikipedia.org/wiki/Groupe\_de\_permutations}} et la permutation identit\'{e} $\{1,\ldots,n\}$ est l'\'{e}l\'{e}ment neutre du groupe.
 
 Pour une permutation $P$ d\'{e}finie par $\{p_{1},\ldots,p_{n}\}$, nous consid\'{e}rons toutes les paires $(p_{i},p_{j})$ possibles et nous comptons le nombre $r$ tel que si $i < j$ alors $p_{i} > p_{j}$. La \emph{signature} de $P$, not\'{e}e $\sigma_{p}$, vaut $(-1)^{r}$. Une permutation de signature $+1$, respectivement $-1$, est dite \emph{paire}, respectivement \emph{impaire}.
+
+Une propri\'{e}t\'{e} remarquable des signatures est que la signature du produit de deux permutations est \'{e}gal au produit de leur signature respective\footnote{Voir \emph{https://fr.wikipedia.org/wiki/Signature\_d\%27une\_permutation}}, soit : $\sigma_{PQ} = \sigma_{P}\sigma_{Q}$. Ainsi une permutation paire appliqu\'{e}e ne change pas le signe de la signature de la permutation sur laquelle a \'{e}t\'{e} r\'{e}alis\'{e}e l'op\'{e}ration. Et dans $N$, il y a autant de permutations paires que de permutations impaires, \`{a} savoir $n!/2$.
+
+\subsection{D\'{e}finition}\label{PAR:1_3_2}
+
+Soit un ensemble de $n$ indices $p_{i}$ tel que chaque indice peut varier de $1$ \`{a} $n$. Le \emph{symbole de Levi-Civita} est le nombre d\'{e}pendant de $n$ indices et not\'{e} indiff\'{e}remment $\epsilon_{p_{1}\ldots p_{n}}$ ou $\epsilon^{p_{1}\ldots p_{n}}$ dont la valeur vaut :
+\begin{itemize}
+	\item $0$ si deux indices sont \'{e}gaux
+	\item $+1$ si la permutation $\{p_{1},\ldots,p_{n}\}$ est paire
+	\item $-1$ si la permutation $\{p_{1},\ldots,p_{n}\}$ est impaire
+\end{itemize}
+
+\section{\'{E}l\'{e}ments de calcul matriciel}\label{PAR:1_4}
